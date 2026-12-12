@@ -1,0 +1,17 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - web/**
+  errors:
+    # Newer Flutter versions mark package:flutter/material.dart as deprecated in
+    # favor of package:material_ui. The course and the tutorials use
+    # flutter/material.dart, so we keep it and hide the deprecation notes.
+    deprecated_member_use: ignore
+
+linter:
+  rules:
+    prefer_const_constructors: true
+    prefer_const_declarations: true
